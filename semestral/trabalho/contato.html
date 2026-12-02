@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Entre em contato com o Café Eclipse. Envie dúvidas, sugestões ou mensagens para nossa equipe.">
+    <meta name="theme-color" content="#120A1E">
+    <title>Contato | Café Eclipse</title>
+    <link rel="icon" href="imagens/Café Lunar Minimalista.ico" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body class="home-page">
+    <a href="#conteudos" class="pular-conteudo">Pular para o conteúdo</a>
+    <!-- CABEÇALHO -->
+    <header class="header" id="topo">
+        <div class="conteudo header-principal">
+            <a class="logo" href="index.html" aria-label="Café Eclipse, página inicial">Café Eclipse</a>
+            <button class="nav-menu" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="nav" id="menu-principal" aria-label="Menu principal">
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="cardapio.html">Cardápio</a></li>
+                    <li><a href="contato.html" aria-current="page">Contato</a></li>
+                    <li><a href="carrinho.html">Carrinho</a></li>
+                    <li><a href="cadastro.html">Cadastro</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main id="conteudos">
+        <!-- APRESENTAÇÃO -->
+        <section class="pagina-hero contato-hero" aria-labelledby="titulo-contato">
+            <div class="conteudo">
+                <span class="etiqueta">ESTAMOS AQUI PARA VOCÊ</span>
+                <h1 id="titulo-contato">Entre em contato</h1>
+                <p>Tem alguma dúvida, sugestão ou deseja conversar conosco? Será um prazer receber sua mensagem!</p>
+            </div>
+        </section>
+        <!-- ÁREA DE CONTATO -->
+        <section class="secao contato-secao" aria-labelledby="titulo-mensagem">
+            <div class="conteudo">
+                <div class="contato-introducao">
+                    <span class="etiqueta">FALE CONOSCO</span>
+                    <h2 id="titulo-mensagem">Como podemos ajudar?</h2>
+                    <p>Escolha uma das formas de contato ou envie sua mensagem pelo formulário.</p>
+                </div>
+                <div class="contato-layout">
+                    <!-- INFORMAÇÕES -->
+                    <aside class="contato-informacoes" aria-label="Informações de contato">
+                        <h3>Nossos contatos</h3>
+                        <p>Estamos sempre à disposição para ouvir você.</p>
+                        <div class="contato-item">
+                            <span class="contato-icone" aria-hidden="true">✉</span>
+                            <div>
+                                <h4>E-mail</h4>
+                                <a href="mailto:contato@cafeeclipse.com">contato@cafeeclipse.com</a>
+                            </div>
+                        </div>
+                        <div class="contato-item">
+                            <span class="contato-icone" aria-hidden="true">◎</span>
+                            <div>
+                                <h4>Instagram</h4>
+                                <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Visite nosso Instagram</a>
+                            </div>
+                        </div>
+                        <div class="contato-item">
+                            <span class="contato-icone" aria-hidden="true">f</span>
+                            <div>
+                                <h4>Facebook</h4>
+                                <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Visite nosso Facebook</a>
+                            </div>
+                        </div>
+                        <div class="contato-frase">
+                            <p>☕ Mais que um café, um momento para chamar de seu.</p>
+                        </div>
+                    </aside>
+                    <!-- FORMULÁRIO -->
+                    <div class="contato-formulario">
+                        <h3>Envie uma mensagem</h3>
+                        <p>Preencha os campos abaixo para falar com nossa equipe.</p>
+                        <form id="formulario-contato" data-email="contato@cafeeclipse.com">
+                            <div class="campo-formulario">
+                                <label for="nome">Nome completo</label>
+                                <input type="text" id="nome" name="nome" placeholder="Digite seu nome" autocomplete="name" maxlength="100" required>
+                            </div>
+                            <div class="campo-formulario">
+                                <label for="email">Seu e-mail</label>
+                                <input type="email" id="email" name="email" placeholder="exemplo@email.com" autocomplete="email" maxlength="150" required>
+                            </div>
+                            <div class="campo-formulario">
+                                <label for="assunto">Assunto</label>
+                                <select id="assunto" name="assunto" required>
+                                    <option value="" disabled selected>Selecione um assunto</option>
+                                    <option value="Dúvida">Dúvida</option>
+                                    <option value="Sugestão">Sugestão</option>
+                                    <option value="Elogio">Elogio</option>
+                                    <option value="Reclamação">Reclamação</option>
+                                    <option value="Pedido">Informações sobre pedido</option>
+                                    <option value="Outro">Outro assunto</option>
+                                </select>
+                            </div>
+                            <div class="campo-formulario">
+                                <label for="mensagem">Sua mensagem</label>
+                                <textarea id="mensagem" name="mensagem" rows="6" placeholder="Escreva sua mensagem aqui..." maxlength="2000" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primario btn-enviar">Enviar mensagem</button>
+                            <p class="aviso-formulario" id="status-contato" role="status" aria-live="polite"></p>
+                            <small>Ao enviar, seu aplicativo de e-mail será aberto para concluir o envio da mensagem.</small>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- MENSAGEM FINAL -->
+        <section class="contato-final">
+            <div class="conteudo">
+                <h2>Será um prazer falar com você!</h2>
+                <p>Obrigado por escolher o Café Eclipse. Estamos esperando sua mensagem.</p>
+                <a href="cardapio.html" class="btn btn-claro">Conheça nosso cardápio</a>
+            </div>
+        </section>
+    </main>
+    <!-- RODAPÉ -->
+    <footer class="footer">
+        <div class="conteudo conteudo-footer">
+            <div class="footer-marca">
+                <a class="logo" href="index.html">Café Eclipse</a>
+                <p>Uma ótima experiência com café. Mais que uma bebida, um momento especial.</p>
+            </div>
+            <div class="footer-links">
+                <h3>Navegação</h3>
+                <a href="index.html">Início</a>
+                <a href="cardapio.html">Cardápio</a>
+                <a href="contato.html">Contato</a>
+                <a href="carrinho.html">Carrinho</a>
+                <a href="cadastro.html">Cadastro</a>
+            </div>
+            <div class="footer-contato">
+                <h3>Entre em contato</h3>
+                <a href="mailto:contato@cafeeclipse.com">contato@cafeeclipse.com</a>
+                <p>
+                    <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a>
+                    ·
+                    <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook</a>
+                </p>
+            </div>
+        </div>
+        <div class="direitos-reservados">
+            <p>&copy; <span id="ano">2026</span> Café Eclipse. Todos os direitos reservados.</p>
+            <a href="#topo">Voltar ao topo ↑</a>
+        </div>
+    </footer>
+</body>
+</html>
