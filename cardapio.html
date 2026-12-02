@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Conheça o cardápio do Café Eclipse: cafés quentes e gelados, doces e salgados.">
+    <meta name="theme-color" content="#120A1E">
+    <title>Cardápio | Café Eclipse</title>
+    <link rel="icon" type="image/x-icon" href="imagens/Café Lunar Minimalista.ico" />
+    <link rel="stylesheet" href="style.css" />
+    </head>
+    <body class="home-page">
+      <a href="#conteudos" class="pular-conteudo">Pular para o conteúdo</a>
+    <!-- CABEÇALHO -->
+    <header class="header" id="topo">
+    <div class="conteudo header-principal">
+        <a class="logo" href="index.html" aria-label="Café Eclipse, página inicial">Café Eclipse</a>
+        <button class="nav-menu" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menu"><span></span><span></span><span></span></button>
+        <nav class="nav" id="menu-principal" aria-label="Principal">
+        <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="cardapio.html" aria-current="page">Cardápio</a></li>
+            <li><a href="contato.html">Contato</a></li>
+            <li><a href="carrinho.html">Carrinho</a></li>
+            <li><a href="cadastro.html">Cadastro</a></li>
+        </ul>
+        </nav>
+    </div>
+    </header>
+
+    <main id="conteudos">
+    <!-- APRESENTAÇÃO DO CARDÁPIO -->
+    <section class="pagina-hero" aria-labelledby="titulo-cardapio">
+        <div class="conteudo">
+          <span class="etiqueta">ÓTIMOS SABORES PARA VOCÊ</span>
+        <h1 id="titulo-cardapio">Nosso Cardápio</h1>
+        <p>Cafés, doces e salgados. Escolha o que você preferir!</p>
+    </div>
+    </section>
+    <!-- CARDÁPIO E FILTROS -->
+    <section class="secao secao-cardapio" aria-labelledby="titulo-produtos">
+        <div class="conteudo cabecalho-cardapio">
+        <h2 class="titulo-cardapio" id="titulo-produtos">Explore nosso cardápio</h2>
+        <p>Escolha o que você preferir</p>
+        </div>
+
+        <!-- BOTÕES DE CATEGORIAS -->
+        <div class="filtros" role="group" aria-label="Filtrar produtos por categoria">
+            <button class="filtro ativado" type="button" data-filter="todos" aria-pressed="true">Todos</button>
+            <button class="filtro" type="button" data-filter="quentes" aria-pressed="false">Cafés quentes</button>
+            <button class="filtro" type="button" data-filter="gelados" aria-pressed="false">Cafés gelados</button>
+            <button class="filtro" type="button" data-filter="doces" aria-pressed="false">Doces e sobremesas</button>
+            <button class="filtro" type="button" data-filter="salgados" aria-pressed="false">Salgados</button>
+        </div>
+        <p id="menu-conteudo" class="aviso-menu" aria-live="polite">
+            Mostrando todos os produtos.
+        </p>
+        <!-- PRODUTOS -->
+        <div class="produtos">
+            <!-- CAFÉS QUENTES -->
+            <article class="card" data-category="quentes">
+            <img src="imagens/WhatsApp Image 2026-11-11 at 14.47.33.jpeg" alt="Xícara de café preto" width="500" height="400" loading="lazy">
+        <div class="card-info">
+          <span class="produto-categoria">CAFÉ QUENTE</span>
+                <h3>Café Preto</h3>
+                <p>Café tradicional e fresquinho.</p>
+                <span class="preco">R$ 6,00</span>
+                <button class="btn btn-primario btn-adicionar" type="button" data-id="cafe-preto" data-name="Café Preto" data-price="6.00" data-image="imagens/WhatsApp Image 2026-11-11 at 14.47.33.jpeg">Adicionar ao carrinho</button>
+              </div>
+            </article>
+            <article class="card" data-category="quentes">
+              <img src="imagens/WhatsApp Image 2026-11-11 at 16.05.04.jpeg" alt="Cappuccino cremoso">
+              <div class="card-info">
+                <span class="produto-categoria">ESPECIALIDADE</span>
+                <h3>Cappuccino</h3>
+                <p>Café com leite e espuma cremosa.</p>
+                <span class="preco">R$ 12,00</span>
+                <button class="btn btn-primario btn-adicionar" type="button" data-id="cappuccino" data-name="Cappuccino" data-price="12.00" data-image="imagens/cappuccino.jpg">Adicionar ao carrinho</button>
+              </div>
+            </article>
+            <!-- CAFÉS GELADOS -->
+            <article class="card" data-category="gelados">
+              <img src="imagens/WhatsApp Image 2026-11-12 at 21.20.14.jpeg" alt="Café gelado com gelo" />
+
+              <div class="card-info">
+                <span class="produto-categoria">REFRESCANTE</span>
+                <h3>Café Gelado</h3>
+                <p>Café refrescante com gelo.</p>
+                <span class="preco">R$ 14,00</span>
+                <button class="btn btn-primario btn-adicionar" type="button" data-id="cafe-gelado" data-name="Café Gelado" data-price="14.00" data-image="imagens/cafe-gelado.jpg">Adicionar ao carrinho</button>
+              </div>
+            </article>
+
+            <article class="card" data-category="gelados">
+              <img src="imagens/WhatsApp Image 2026-11-25 at 10.24.04.jpeg" alt="Frappuccino" />
+
+              <div class="card-info">
+                <span class="produto-categoria">ESPECIALIDADE GELADA</span>
+                <h3>Frappuccino</h3>
+
+                <p>Bebida gelada e cremosa.</p>
+
+                <span class="preco">R$ 16,00</span>
+                <button class="btn btn-primario btn-adicionar" type="button" data-id="frappuccino" data-name="Frappuccino" data-price="16.00" data-image="imagens/frappuccino.jpg">Adicionar ao carrinho</button>
+              </div>
+            </article>
+
+            <!-- DOCES E SOBREMESAS -->
+            <article class="card" data-category="doces">
+              <img
+                src="imagens/Fatia de bolo de chocolate com ganache brilhante.png"
+                alt="Fatia de bolo de chocolate"/>
+
+              <div class="card-info">
+                <span class="produto-categoria">SOBREMESA</span>
+                <h3>Bolo de Chocolate</h3>
+
+                <p>Bolo macio com cobertura de chocolate.</p>
+
+                <span class="preco">R$ 10,00</span>
+                <button class="btn btn-primario btn-adicionar" type="button" data-id="bolo-chocolate" data-name="Bolo de Chocolate" data-price="10.00" data-image="imagens/bolo-chocolate.jpg">Adicionar ao carrinho</button>
+              </div>
+            </article>
+
+            <article class="card" data-category="doces">
+              <img src="imagens/Brownies Fudgy com Leite ao Fundo.png" alt="Brownie de chocolate" />
+
+              <div class="card-info">
+                <span class="produto-categoria">SOBREMESA</span>
+                <h3>Brownie</h3>
+
+                <p>Brownie de chocolate com casquinha.</p>
+
+                <span class="preco">R$ 9,00</span>
+                <button class="btn btn-primario btn-adicionar" type="button" data-id="brownie" data-name="Brownie" data-price="9.00" data-image="imagens/brownie.jpg">Adicionar ao carrinho</button>
+              </div>
+            </article>
+
+            <!-- SALGADOS -->
+            <article class="card" data-category="salgados">
+              <img src="imagens/Coxinhas Crocantes com Molho Vermelho.png" alt="Coxinha de frango" />
+
+              <div class="card-info">
+                <span class="produto-categoria">SALGADO</span>
+                <h3>Coxinha</h3>
+
+                <p>Coxinha crocante de frango.</p>
+
+                <span class="preco">R$ 7,00</span>
+                <button class="btn btn-primario btn-adicionar" type="button" data-id="coxinha" data-name="Coxinha" data-price="7.00" data-image="imagens/coxinha.jpg">Adicionar ao carrinho</button>
+              </div>
+            </article>
+
+            <article class="card" data-category="salgados">
+              <img src="imagens/Cesto de Pães de Queijo Dourados.png" alt="Pães de queijo" />
+
+              <div class="card-info">
+                <span class="produto-categoria">SALGADO</span>
+                <h3>Pão de Queijo</h3>
+
+                <p>Pão de queijo quentinho.</p>
+
+                <span class="preco">R$ 6,00</span>
+                <button class="btn btn-primario btn-adicionar" type="button" data-id="pao-queijo" data-name="Pão de Queijo" data-price="6.00" data-image="imagens/pao-queijo.jpg">Adicionar ao carrinho</button> 
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer class="footer">
+      <div class="conteudo conteudo-footer">
+        <div>
+          <strong class="logo">Café Eclipse</strong>
+        </div>
+
+        <div>
+          <p>contato@cafeeclipse.com</p>
+
+          <p>
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener">
+              Instagram
+            </a>
+
+            ·
+
+            <a href="https://www.facebook.com/" target="_blank" rel="noopener">
+              Facebook
+            </a>
+          </p>
+        </div>
+      </div>
+
+      <div class="direitos-reservados">
+        <p>
+          &copy; <span id="ano">2026</span>
+          Café Eclipse | Todos os direitos reservados
+        </p>
+      </div>
+    </footer>
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js" defer></script>
+    <script src="cardapio.js" defer></script>
+  </body>
+</html>

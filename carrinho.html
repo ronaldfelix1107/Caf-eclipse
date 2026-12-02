@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Confira seus produtos escolhidos no Café Eclipse.">
+    <meta name="theme-color" content="#120A1E">
+    <title>Carrinho | Café Eclipse</title>
+    <link rel="icon" href="imagens/Café Lunar Minimalista.ico" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <script src="cardapio.js" defer></script>
+</head>
+<body class="home-page">
+    <a href="#conteudos" class="pular-conteudo">Pular para o conteúdo</a>
+    <!-- CABEÇALHO -->
+    <header class="header" id="topo">
+        <div class="conteudo header-principal">
+            <a class="logo" href="index.html" aria-label="Café Eclipse, página inicial">Café Eclipse</a>
+            <button class="nav-menu" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="nav" id="menu-principal" aria-label="Menu principal">
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="cardapio.html">Cardápio</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                    <li><a href="carrinho.html" aria-current="page">Carrinho</a></li>
+                    <li><a href="cadastro.html">Cadastro</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main id="conteudos">
+        <!-- APRESENTAÇÃO -->
+        <section class="pagina-hero">
+            <div class="conteudo">
+                <span class="etiqueta">SEUS FAVORITOS ESTÃO AQUI</span>
+                <h1>Meu Carrinho</h1>
+                <p>Confira suas escolhas e organize seu pedido.</p>
+            </div>
+        </section>
+        <!-- CARRINHO -->
+        <section class="secao carrinho-secao">
+            <div class="conteudo">
+                <div class="carrinho-layout">
+                    <div class="lista-carrinho-container">
+                        <div class="titulo-lista-carrinho">
+                            <h2>Seus produtos</h2>
+                            <a href="cardapio.html">← Continuar comprando</a>
+                        </div>
+                        <div class="lista-carrinho" id="itens-carrinho" aria-live="polite">
+                            <p>Carregando seu carrinho...</p>
+                        </div>
+                    </div>
+                    <aside class="resumo-carrinho">
+                        <h2>Resumo do pedido</h2>
+                        <div class="linha-resumo">
+                            <span>Quantidade de itens</span>
+                            <strong id="quantidade-total">0</strong>
+                        </div>
+                        <div class="linha-resumo total-resumo">
+                            <span>Total</span>
+                            <strong id="total-carrinho">R$ 0,00</strong>
+                        </div>
+                        <button class="btn btn-primario btn-finalizar" type="button" id="finalizar-pedido">Finalizar pedido</button>
+                        <p class="status-pedido" id="status-pedido" role="status" aria-live="polite"></p>
+                        <button class="btn btn-secundario btn-limpar" type="button" id="limpar-carrinho">Esvaziar carrinho</button>
+                        <a href="cardapio.html" class="btn btn-limpar btn-continuar">Continuar comprando</a>
+                        <p class="observacao-carrinho">Confira os produtos e as quantidades antes de continuar.</p>
+                    </aside>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- RODAPÉ -->
+    <footer class="footer">
+        <div class="conteudo conteudo-footer">
+            <div class="footer-marca">
+                <a class="logo" href="index.html">Café Eclipse</a>
+                <p>Uma ótima experiência com café. Mais que uma bebida, um momento especial.</p>
+            </div>
+            <div class="footer-links">
+                <h3>Navegação</h3>
+                <a href="index.html">Início</a>
+                <a href="cardapio.html">Cardápio</a>
+                <a href="contato.html">Contato</a>
+                <a href="carrinho.html">Carrinho</a>
+                <a href="cadastro.html">Cadastro</a>
+            </div>
+            <div class="footer-contato">
+                <h3>Entre em contato</h3>
+                <a href="mailto:contato@cafeeclipse.com">contato@cafeeclipse.com</a>
+                <p>
+                    <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a>
+                    ·
+                    <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook</a>
+                </p>
+            </div>
+        </div>
+        <div class="direitos-reservados">
+            <p>&copy; <span id="ano">2026</span> Café Eclipse. Todos os direitos reservados.</p>
+            <a href="#topo">Voltar ao topo ↑</a>
+        </div>
+    </footer>
+</body>
+</html>

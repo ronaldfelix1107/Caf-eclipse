@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Café Eclipse: cafés especiais, doces e salgados para deixar o seu dia mais especial.">
+    <meta name="theme-color" content="#120A1E">
+    <title>Café Eclipse</title>
+    <link rel="icon" type="image/x-icon" href="imagens/Café Lunar Minimalista.ico">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body class="home-page">
+    <a href="#conteudos" class="pular-conteudo">Pular para o conteúdo</a>
+    <header class="header" id="topo">
+        <div class="conteudo header-principal">
+            <a class="logo" href="index.html" aria-label="Café Eclipse, página inicial">Café Eclipse</a>
+            <button class="nav-menu" type="button" aria-expanded="false"
+            aria-controls="menu-principal" aria-label="Abrir menu"><span></span><span></span><span></span></button>
+            <nav class="nav" id="menu-principal" aria-label="Principal">
+                <ul>
+                    <li><a href="index.html" aria-current="page">Início</a></li>
+                    <li><a href="cardapio.html">Cardápio</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                    <li><a href="carrinho.html">Carrinho</a></li>
+                    <li><a href="cadastro.html">Cadastro</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main id="conteudos">
+        <section class="hero" aria-labelledby="titulo-principal">
+            <div class="conteudo hero-destaque">
+                <div class="hero-texto">
+                    <span class="etiqueta">CAFÉ ESPECIAL | MOMENTOS ESPECIAIS</span>
+                    <h1 id="titulo-principal">O dia só começa <span>depois do café.</span></h1>
+                    <p>Aproveite nossas bebidas especiais</p>
+                    <div class="botoes-hero">
+                        <a class="btn btn-primario" href="cardapio.html">Conheça nosso cardápio</a>
+                        <a class="btn btn-secundario" href="carrinho.html">Faça seu pedido</a>
+                </div>
+                <div class="detalhes-hero">
+                    <span>Cafés especiais · Doces · Salgados</span>
+                </div>
+                </div>
+                <figure class="hero-imagens">
+                    <img src="imagens/WhatsApp Image 2026-11-03 at 13.20.56 (1).jpeg" alt="Café preparado em cima de uma mesa" width="640" height="720" fetchpriority="high">
+                    <figcaption>Macchiato, um ótimo lanche</figcaption>
+                </figure>
+            </div>
+        </section>
+        <section class="secao" aria-labelledby="titulo-destaques">
+                <div class="conteudo">
+                    <div class="secao-destaques">
+                        <span class="etiqueta">ESCOLHAS DA CASA</span>
+                        <h2 id="titulo-destaques">Os mais pedidos</h2>
+                        <p>Os favoritos dos nossos clientes</p>
+                    </div>
+                    
+                    
+<div class="cartas" id="cards-destaque">
+    <article class="cartao-produto">
+        <img src="imagens/WhatsApp Image 2026-11-11 at 14.47.33.jpeg" alt="Xícara de café espresso">
+        <div class="produto-info">
+            <span class="produto-categoria">CLÁSSICO</span>
+            <h3>Espresso</h3>
+            <p>Um ótimo café clássico.</p>
+            <a href="cardapio.html" class="link-produto">Conhecer produto</a>
+        </div>
+    </article>
+    <article class="cartao-produto">
+        <img src="imagens/WhatsApp Image 2026-11-11 at 16.05.04.jpeg" alt="Cappuccino cremoso">
+        <div class="produto-info">
+            <span class="produto-categoria">ESPECIALIDADE</span>
+            <h3>Cappuccino</h3>
+            <p>Uma ótima combinação de café e leite.</p>
+            <a href="cardapio.html" class="link-produto">Conhecer produto</a>
+        </div>
+    </article>
+    <article class="cartao-produto">
+        <img src="imagens/WhatsApp Image 2026-11-12 at 21.20.14.jpeg" alt="Copo de café gelado">
+        <div class="produto-info">
+            <span class="produto-categoria">REFRESCANTE</span>
+            <h3>Café gelado</h3>
+            <p>Uma bebida para aproveitar em qualquer momento.</p>
+            <a href="cardapio.html" class="link-produto">Conhecer produto</a>
+        </div>
+    </article>
+</div>
+        </section>
+    
+        <section class="secao secao-vantagens" aria-labelledby="titulo-vantagens">
+            <div class="conteudo">
+                <div class="secao-destaques">
+                    <span class="etiqueta">POR QUE ESCOLHER</span>
+                    <h2 id="titulo-vantagens">Oferecemos um ótimo café todos os dias</h2>
+                    <p>Cada detalhe do Café Eclipse foi pensado para tornar o seu momento especial.</p>
+                </div>
+                <div class="vantagens">
+                    <article class="vantagem"><span aria-hidden="true">☕</span><h3>Café fresquinho</h3><p>Bebidas preparadas na hora, do jeito que você gosta.</p></article>
+                    <article class="vantagem"><span aria-hidden="true">🥐</span><h3>Para todos os gostos</h3><p>Cafés quentes e gelados, doces e salgados em um só lugar.</p></article>
+                    <article class="vantagem"><span aria-hidden="true">🍴</span><h3>Ambiente acolhedor</h3><p>Um espaço tranquilo para conversar, estudar e relaxar.</p></article>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="conteudo conteudo-footer">
+            <div class="footer-marca">
+                <a class="logo" href="index.html">Café Eclipse</a>
+                <p>Uma ótima experiência com café</p>
+            </div>
+            <div class="footer-links">
+                <h3>Navegação</h3>
+                <a href="index.html">Início</a>
+                <a href="cardapio.html">Cardápio</a>
+                <a href="contato.html">Contato</a>
+                <a href="carrinho.html">Carrinho</a>
+                <a href="cadastro.html">Cadastro</a>
+            </div>
+            <div class="footer-contato "><p>contato@cafeeclipse.com</p><p><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a></p></div>
+        </div>
+        <div class="direitos-reservados">
+            <p>&copy; <span id="ano">2026</span> Café Eclipse | Todos os direitos reservados</p>
+        </div>
+    </footer>
+</body>
+</html>
